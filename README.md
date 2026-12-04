@@ -1,2 +1,2 @@
 # Veterinary-Website-Example
-Example Vet website
+Example Vet website with a look going for simple, modern, family orientient clinic with an emphasis on a personal touch. Color themes shades of blue with accents of grey and white. Include pictures of only dogs and cats. Sections for the website shuold include all normal of a buisness ex. Home, About Us, Services, Contact... should also include My team section as the people of the clinic are important. For that section also include demo pictures of staff with a short bio.
