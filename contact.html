@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="form-action 'none'">
+  <meta name="description" content="Find Bluebell Veterinary Clinic’s demo contact details and try the contact form.">
+  <meta name="theme-color" content="#f8f8f3">
+  <title>Contact | Bluebell Veterinary Clinic</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-icon" aria-hidden="true">✿</span>
+        <span><strong>Bluebell</strong><small>VETERINARY CLINIC</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#team">Our Team</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a href="appointment.html" class="button button-primary nav-cta">Book a Visit <span aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-intro" aria-labelledby="page-title">
+      <div class="container">
+        <p class="eyebrow">Contact</p>
+        <h1 id="page-title">We’d love to hear from you.</h1>
+        <p>Have a question about Bluebell or what to bring to your first visit? Get in touch.</p>
+      </div>
+    </section>
+
+    <section class="page-body" aria-labelledby="form-title">
+      <div class="container page-grid">
+        <form class="form-card" data-demo-form="contact" method="post" aria-labelledby="form-title" aria-describedby="form-note">
+          <h2 id="form-title">Send a message</h2>
+          <p id="form-note">This demo form checks your entries in your browser. Use sample information. An asterisk (*) marks a required field.</p>
+          <div class="form-grid">
+            <div class="field">
+              <label for="contact-name">Your name <span aria-hidden="true">*</span></label>
+              <input id="contact-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="80" aria-describedby="contact-name-error">
+              <p class="field-error" id="contact-name-error" data-field-error hidden></p>
+            </div>
+            <div class="field">
+              <label for="contact-email">Email <span aria-hidden="true">*</span></label>
+              <input id="contact-email" name="email" type="email" autocomplete="email" required maxlength="254" aria-describedby="contact-email-error">
+              <p class="field-error" id="contact-email-error" data-field-error hidden></p>
+            </div>
+            <div class="field field-wide">
+              <label for="topic">What can we help with? <span aria-hidden="true">*</span></label>
+              <select id="topic" name="topic" required aria-describedby="topic-error">
+                <option value="">Select a topic</option>
+                <option value="general">General question</option>
+                <option value="records">Medical records</option>
+                <option value="billing">Billing</option>
+                <option value="feedback">Feedback</option>
+                <option value="other">Other</option>
+              </select>
+              <p class="field-error" id="topic-error" data-field-error hidden></p>
+            </div>
+            <div class="field field-wide">
+              <label for="message">Message <span aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="6" required minlength="10" maxlength="1000" aria-describedby="message-hint message-error"></textarea>
+              <p class="field-hint" id="message-hint">10–1,000 characters.</p>
+              <p class="field-error" id="message-error" data-field-error hidden></p>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button class="button button-primary" type="submit">Send Message <span aria-hidden="true">→</span></button>
+          </div>
+          <p class="form-status" data-form-status tabindex="-1" role="status" hidden></p>
+          <noscript><p>Please enable JavaScript to try this demo form.</p></noscript>
+        </form>
+
+        <aside class="page-sidebar" id="clinic-info" aria-label="Clinic information">
+          <section class="info-card">
+            <h2>Clinic details</h2>
+            <address>
+              48 Willow Lane<br>
+              Portland, OR<br>
+              <a href="tel:+15035550142">(503) 555-0142</a><br>
+              <a href="mailto:hello@bluebell.example">hello@bluebell.example</a>
+            </address>
+            <p class="field-hint">These are demo contact details.</p>
+          </section>
+          <section class="info-card">
+            <h2>Opening hours</h2>
+            <dl>
+              <div><dt>Monday–Friday</dt><dd>8 am–6 pm</dd></div>
+              <div><dt>Saturday</dt><dd>9 am–1 pm</dd></div>
+              <div><dt>Sunday</dt><dd>Closed</dd></div>
+            </dl>
+          </section>
+        </aside>
+      </div>
+    </section>
+
+    <section class="page-body" aria-labelledby="faq-title">
+      <div class="container">
+        <h2 id="faq-title">Common questions</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Can I make an appointment online?</summary>
+            <p>Try the <a href="appointment.html">appointment request form</a> to choose a service and preferred date.</p>
+          </details>
+          <details>
+            <summary>What should I bring to my pet’s first visit?</summary>
+            <p>Bring your pet’s vaccination records, any recent medical records, and a list of current medications. Dogs should arrive on a leash and cats in a secure carrier.</p>
+          </details>
+          <details>
+            <summary>What should I do in an emergency?</summary>
+            <p>Call your nearest emergency veterinary hospital right away if your pet needs urgent care.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html"><span class="brand-icon" aria-hidden="true">✿</span><span><strong>Bluebell</strong><small>VETERINARY CLINIC</small></span></a>
+          <p>48 Willow Lane, Portland, OR<br><a href="tel:+15035550142">(503) 555-0142</a></p>
+        </div>
+        <nav aria-label="Footer">
+          <a href="index.html#about">About</a>
+          <a href="index.html#services">Services</a>
+          <a href="index.html#team">Our Team</a>
+          <a href="contact.html" aria-current="page">Contact</a>
+          <a href="appointment.html">Book a Visit</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Bluebell Veterinary Clinic</p>
+        <p>Fictional clinic website demo.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
