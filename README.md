@@ -1,9 +1,9 @@
 # Veterinary-Website-Example
-Example Vet website with a look going for simple, modern, family orientient clinic with an emphasis on a personal touch. Color themes shades of blue with accents of grey and white. Include pictures of only dogs and cats. Sections for the website shuold include all normal of a buisness ex. Home, About Us, Services, Contact... should also include My team section as the people of the clinic are important. For that section also include demo pictures of staff with a short bio.
+Demo website for a modern, family-oriented veterinary clinic with a personal touch. The site uses soft blues and light tan and features dogs, cats, fictional staff portraits and bios, and an illustrative reception photo.
 
 ## Run the demo
 
-The site is static and uses plain HTML, CSS, and JavaScript. From this directory, run:
+Country Lakes Animal Clinic is a fictional practice for dogs and cats. The demo uses plain HTML, CSS, and JavaScript. From this directory, run:
 
 ```sh
 python3 -m http.server 3000
