@@ -23,7 +23,7 @@
 :root {
   color-scheme: light;
   --navy: #15324b;
-  --muted: #E5E5E5;
+  --muted: #425769;
 
   /* Button and accent blues. Edit these values to change their color across the site. */
   --button-blue: #28618b;
@@ -35,8 +35,8 @@
 
   --soft-blue: #dce9f1;
   --pale-blue: #e6eef4;
-  --sand: #efe5d3;
-  --sand-light: #f4eddf;
+  --grey: #E5E5E5;
+  --dark-grey: #CBCBCB;
   --border: #c5d6e1;
   --serif: Fraunces, Georgia, serif;
   --sans: Manrope, system-ui, sans-serif;
