@@ -23,7 +23,7 @@
 :root {
   color-scheme: light;
   --navy: #15324b;
-  --muted: #425769;
+  --muted: #E5E5E5;
 
   /* Button and accent blues. Edit these values to change their color across the site. */
   --button-blue: #28618b;
